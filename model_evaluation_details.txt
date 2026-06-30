@@ -1,0 +1,47 @@
+PLANT DISEASE CLASSIFICATION MODEL - FINAL EVALUATION
+================================================================================
+
+Validation Accuracy: 0.8998 (89.98%)
+Validation Loss: 0.3244
+Total Classes: 15
+
+PER-CLASS ACCURACY:
+--------------------------------------------------------------------------------
+Pepper__bell___Bacterial_spot                       98.99%     199
+Potato___healthy                                    96.67%     30
+Pepper__bell___healthy                              96.61%     295
+Potato___Early_blight                               96.50%     200
+Tomato_Bacterial_spot                               96.47%     425
+Tomato__Tomato_mosaic_virus                         94.59%     74
+Tomato__Tomato_YellowLeaf__Curl_Virus               93.14%     641
+Tomato_healthy                                      91.82%     318
+Tomato_Leaf_Mold                                    90.00%     190
+Potato___Late_blight                                89.50%     200
+Tomato_Late_blight                                  86.88%     381
+Tomato_Spider_mites_Two_spotted_spider_mite         84.18%     335
+Tomato__Target_Spot                                 83.57%     280
+Tomato_Septoria_leaf_spot                           82.77%     354
+Tomato_Early_blight                                 73.00%     200
+
+TOP MISCLASSIFICATIONS:
+--------------------------------------------------------------------------------
+Tomato_Spider_mites_Two_spotted_spider_mite -> Tomato__Target_Spot     : 41
+Tomato_healthy -> Tomato__Target_Spot                                  : 20
+Tomato_Late_blight -> Tomato_Early_blight                              : 17
+Tomato_Septoria_leaf_spot -> Tomato_Early_blight                       : 17
+Tomato__Target_Spot -> Tomato_Spider_mites_Two_spotted_spider_mite     : 16
+Tomato_Early_blight -> Tomato_Septoria_leaf_spot                       : 14
+Tomato_Septoria_leaf_spot -> Tomato_Bacterial_spot                     : 13
+Tomato__Tomato_YellowLeaf__Curl_Virus -> Tomato_Spider_mites_Two_spotted_spider_mite : 13
+Tomato__Tomato_YellowLeaf__Curl_Virus -> Pepper__bell___Bacterial_spot : 11
+Tomato_Late_blight -> Tomato_Leaf_Mold                                 : 10
+Tomato_Leaf_Mold -> Tomato_Early_blight                                : 10
+Pepper__bell___healthy -> Pepper__bell___Bacterial_spot                : 9
+Tomato_Bacterial_spot -> Tomato_Septoria_leaf_spot                     : 9
+Tomato_Early_blight -> Tomato__Target_Spot                             : 9
+Tomato_Septoria_leaf_spot -> Pepper__bell___Bacterial_spot             : 9
+Tomato__Target_Spot -> Tomato_Septoria_leaf_spot                       : 9
+Tomato__Tomato_YellowLeaf__Curl_Virus -> Tomato_Bacterial_spot         : 9
+Tomato_Late_blight -> Potato___Late_blight                             : 8
+Tomato_Septoria_leaf_spot -> Tomato__Target_Spot                       : 8
+Tomato_Early_blight -> Tomato_Spider_mites_Two_spotted_spider_mite     : 7
